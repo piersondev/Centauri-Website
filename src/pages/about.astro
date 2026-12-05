@@ -20,7 +20,7 @@ const base = import.meta.env.BASE_URL;
     <div class="hero-overlay"></div>
     <div class="hero-content">
       <p class="hero-eyebrow">CENTAURI LIFTING CLUB</p>
-      <h1 class="hero-title">WE WERE MADE<br />FOR MORE</h1>
+      <h1 class="hero-title">AS WE HAVE BEEN CREATED,<br />SO WE MUST CREATE</h1>
     </div>
   </section>
 
@@ -28,67 +28,14 @@ const base = import.meta.env.BASE_URL;
   <section class="section section-mission">
     <div class="section-inner section-inner--narrow">
       <p class="section-label">THE MISSION</p>
-      <h2 class="section-heading">BEYOND THE GYM</h2>
+      <h2 class="section-heading">CLOTHING THAT INSPIRES</h2>
       <p class="section-body">
-        Alpha Centauri. 4.37 light-years away. The closest star system to our own
-        and the next great frontier of human ambition. We chose that name because it
-        reflects a simple truth: the most meaningful things humanity has ever
-        accomplished were once thought to be out of reach.
+        Centauri Lifting Club was founded in Gainesville in 2026 to create high
+        performance clothing for creators, engineers, and people that are always
+        building something new. Our design takes on elements of Greek mythology,
+        space exploration, and technology for inspiring graphics that drive people
+        to create more.
       </p>
-      <p class="section-body">
-        The same mindset that will carry the first human beings into deep space is
-        the same mindset forged in the gym: unwavering belief, the drive to build
-        something greater, and the refusal to accept limits as permanent.
-      </p>
-    </div>
-  </section>
-
-  <div class="full-divider"></div>
-
-  <!-- Values section -->
-  <section class="section section-values">
-    <div class="section-inner">
-      <p class="section-label">THE VALUES</p>
-      <div class="values-grid">
-        <div class="value">
-          <h3 class="value-name">BELIEF</h3>
-          <p class="value-body">
-            Every civilizational leap began with someone who believed before
-            there was evidence to justify it. We carry that same conviction
-            into every session.
-          </p>
-        </div>
-        <div class="value">
-          <h3 class="value-name">CREATION</h3>
-          <p class="value-body">
-            Humans were not merely built to survive — we were designed to
-            create. Centauri stands at the intersection of art, engineering,
-            and technology.
-          </p>
-        </div>
-        <div class="value">
-          <h3 class="value-name">TRANSCENDENCE</h3>
-          <p class="value-body">
-            To go beyond what was previously possible. The body is the
-            first frontier. Master it, and you begin to understand how
-            far the human spirit can actually reach.
-          </p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <div class="full-divider"></div>
-
-  <!-- Closing statement -->
-  <section class="section section-closing">
-    <div class="section-inner section-inner--narrow">
-      <blockquote class="closing-quote">
-        "Every piece we make must function without compromise, but form is
-        never an afterthought. Compelling design is what separates the made
-        from the meaningful."
-      </blockquote>
-      <p class="closing-sub">— CENTAURI LIFTING CLUB</p>
       <a href={`${base}clothing`} class="closing-cta">SHOP THE COLLECTION</a>
     </div>
   </section>
@@ -144,10 +91,10 @@ const base = import.meta.env.BASE_URL;
 
   .hero-title {
     font-family: var(--font-brand);
-    font-size: clamp(36px, 6vw, 78px);
+    font-size: clamp(24px, 4.4vw, 58px);
     font-weight: 400;
-    letter-spacing: 0.18em;
-    line-height: 1.14;
+    letter-spacing: 0.14em;
+    line-height: 1.3;
     animation: fadeUp 1s ease 0.55s both;
   }
 
@@ -204,67 +151,7 @@ const base = import.meta.env.BASE_URL;
     margin-bottom: 0;
   }
 
-  .full-divider {
-    height: 1px;
-    background: var(--gray-light);
-    margin: 0 3rem;
-  }
-
-  /* ── Values ── */
-  .section-values .section-label {
-    text-align: center;
-    display: block;
-    margin-bottom: 3.5rem;
-  }
-
-  .values-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 3rem;
-  }
-
-  .value {
-    text-align: center;
-  }
-
-  .value-name {
-    font-family: var(--font-brand);
-    font-size: 17px;
-    font-weight: 400;
-    letter-spacing: 0.22em;
-    margin-bottom: 1.25rem;
-    padding-bottom: 1.25rem;
-    border-bottom: 1px solid var(--gray-light);
-  }
-
-  .value-body {
-    font-size: 16px;
-    font-weight: 300;
-    line-height: 1.9;
-    letter-spacing: 0.02em;
-    color: #555;
-  }
-
-  /* ── Closing ── */
-  .closing-quote {
-    font-family: var(--font-brand);
-    font-size: clamp(19px, 2vw, 25px);
-    font-weight: 400;
-    letter-spacing: 0.06em;
-    line-height: 1.65;
-    font-style: italic;
-    color: var(--black);
-    margin-bottom: 1.5rem;
-  }
-
-  .closing-sub {
-    font-size: 13px;
-    font-weight: 300;
-    letter-spacing: 0.3em;
-    color: var(--gray);
-    margin-bottom: 3rem;
-  }
-
+  /* ── Shop button ── */
   .closing-cta {
     display: inline-block;
     padding: 0.9rem 3rem;
@@ -273,6 +160,7 @@ const base = import.meta.env.BASE_URL;
     font-size: 14px;
     font-weight: 400;
     letter-spacing: 0.26em;
+    margin-top: 3.5rem;
     transition: opacity 0.2s;
   }
 
@@ -281,17 +169,8 @@ const base = import.meta.env.BASE_URL;
   }
 
   @media (max-width: 768px) {
-    .values-grid {
-      grid-template-columns: 1fr;
-      gap: 2.5rem;
-    }
-
     .section {
       padding: 5rem 1.5rem;
-    }
-
-    .full-divider {
-      margin: 0 1.5rem;
     }
   }
 </style>
